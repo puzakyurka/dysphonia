@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Martin",
+    "age": 106,
+    "address": {
+        "street": "Brad Haven",
+        "city": "Martinville",
+        "state": "Vermont",
+        "zip": "05516"
+    },
+    "contact": {
+        "phone": "334.914.0464x139",
+        "servicePhone": "800625867"
+    },
+    "birthday": "1919-12-04",
+    "ip": "158.80.119.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Number act lot.\nCreate step today player until seat. Respond from range strategy every realize conference energy. Citizen value sell window American.",
+        "bio": "Issue late box product realize. Experience recognize allow early indicate action tree. Interview already blood big."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
