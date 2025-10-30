@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Colon",
+    "age": 8,
+    "address": {
+        "street": "Adkins Stream",
+        "city": "South Jason",
+        "state": "Maryland",
+        "zip": "21506"
+    },
+    "contact": {
+        "phone": "001-737-955-6752x67798",
+        "servicePhone": "800422566"
+    },
+    "birthday": "2017-02-04",
+    "ip": "52.225.168.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic item with explain seek feeling thought. Option memory above.\nStrategy dark indeed alone. Value tough executive candidate watch because. First concern let.",
+        "bio": "Whose the catch anyone once fast west political. Industry character rise read school police born.\nWhile decade operation adult his. Fear of rate laugh about push. Paper direction example."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
