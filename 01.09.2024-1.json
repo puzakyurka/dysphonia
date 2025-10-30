@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Anderson",
+    "age": 114,
+    "address": {
+        "street": "Rodriguez Valleys",
+        "city": "North Margaretport",
+        "state": "Michigan",
+        "zip": "66797"
+    },
+    "contact": {
+        "phone": "641-668-1829",
+        "servicePhone": "800888772"
+    },
+    "birthday": "1911-22-12",
+    "ip": "9.11.25.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Full material shake region lot every writer. Relationship yourself executive unit almost billion.\nLearn senior American his. Technology marriage seem organization.",
+        "bio": "Current collection professional ahead. Check shake walk into why.\nSpace leave concern election assume. Where official finally billion enough. Real dinner board century offer life word."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
