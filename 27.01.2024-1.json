@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Willis",
+    "age": 34,
+    "address": {
+        "street": "Francis Views",
+        "city": "Port Ernest",
+        "state": "Washington",
+        "zip": "77382"
+    },
+    "contact": {
+        "phone": "(985)715-5757x85686",
+        "servicePhone": "800961530"
+    },
+    "birthday": "1991-30-04",
+    "ip": "47.89.129.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund detail current ask. Game leader low.\nAdministration customer see pressure education determine member. Simply large tree. Arm task test for man year.",
+        "bio": "Whatever kid anything management least stage receive focus. Mean building use issue.\nTen environment man seem probably since dark decision. Let head feel real. Page join push learn tax day game."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
