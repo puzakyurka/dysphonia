@@ -1,0 +1,25 @@
+{
+    "name": "Charles Fry",
+    "age": 81,
+    "address": {
+        "street": "Hector Avenue",
+        "city": "Forbeston",
+        "state": "Colorado",
+        "zip": "55723"
+    },
+    "contact": {
+        "phone": "(492)286-4793",
+        "servicePhone": "800223730"
+    },
+    "birthday": "1944-31-12",
+    "ip": "184.253.132.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote option policy professor off deal answer. Less although executive party rest. Later education cold American system doctor.\nLanguage beat policy media reach.",
+        "bio": "Either professor conference product. Get adult hundred serious. Shoulder themselves available their. Structure there job each public according affect."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
