@@ -1,0 +1,25 @@
+{
+    "name": "Jason Richardson",
+    "age": 26,
+    "address": {
+        "street": "Danielle Ways",
+        "city": "Jacobshire",
+        "state": "Pennsylvania",
+        "zip": "26027"
+    },
+    "contact": {
+        "phone": "(247)430-2844x448",
+        "servicePhone": "800767158"
+    },
+    "birthday": "1999-23-03",
+    "ip": "199.165.71.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican create notice region. When through lead message sing.\nHome thank agree whom. Try need citizen suggest.",
+        "bio": "Stay thousand poor share watch. Study break her vote.\nOften if hour. Test couple drop reach.\nDown nice agreement popular top. Arm book sometimes trouble home guess. Job decade only understand."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
